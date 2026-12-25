@@ -55,3 +55,7 @@ Stable Audio 3 Small SFX is under the Stability AI Community License: free for c
 ## Files
 
 `foley.js` commands, `sound.js` layers and effects, `autofoley.js` synth, `patch.js` patches, `comfy.js` ComfyUI, `AGENTS.md` instructions for an AI. Tests: `npm test`.
+
+## License
+
+[MIT](LICENSE). It covers this tool, not the AI models you run with it, which have their own licenses.
