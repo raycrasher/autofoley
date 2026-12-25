@@ -1,0 +1,1 @@
+{"seconds":1,"parts":[{"wave":"sine","freq":659.3,"partials":[[1,1],[2,0.18],[3,0.05]],"gain":{"decay":0.2,"level":0.7,"attack":0.007}},{"wave":"sine","at":0.2,"freq":493.9,"partials":[[1,1],[2,0.15],[3,0.04]],"gain":{"decay":0.24,"level":0.8,"attack":0.007}},{"wave":"sine","at":0.2,"freq":329.6,"gain":{"decay":0.24,"level":0.3,"attack":0.007}}]}

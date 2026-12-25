@@ -1,0 +1,1 @@
+{"seconds":0.2,"parts":[{"wave":"white","drive":3,"filter":[{"type":"hp","freq":450},{"type":"lp","freq":7500}],"gain":{"decay":0.032,"level":1}},{"wave":"sine","freq":[[0,1100],[0.012,260],[0.1,150]],"gain":{"decay":0.018,"level":0.9}},{"wave":"pink","drive":4,"filter":{"type":"bp","freq":1300,"q":0.5},"gain":{"decay":0.05,"level":1}}]}

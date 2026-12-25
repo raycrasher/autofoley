@@ -1,0 +1,10 @@
+{
+  "checkpoint": { "class_type": "CheckpointLoaderSimple", "inputs": { "ckpt_name": "stable_audio_3_small_sfx.safetensors" } },
+  "encoder": { "class_type": "CLIPLoader", "inputs": { "clip_name": "t5gemma_b_b_ul2.safetensors", "type": "stable_audio", "device": "default" } },
+  "positive": { "class_type": "CLIPTextEncode", "inputs": { "clip": ["encoder", 0], "text": "{{prompt}} Length: {{whole_seconds}} seconds" } },
+  "negative": { "class_type": "CLIPTextEncode", "inputs": { "clip": ["encoder", 0], "text": "" } },
+  "latent": { "class_type": "EmptyLatentAudio", "inputs": { "seconds": "{{seconds}}", "batch_size": 1 } },
+  "sampler": { "class_type": "KSampler", "inputs": { "model": ["checkpoint", 0], "positive": ["positive", 0], "negative": ["negative", 0], "latent_image": ["latent", 0], "seed": "{{seed}}", "steps": 8, "cfg": 1, "sampler_name": "lcm", "scheduler": "simple", "denoise": 1 } },
+  "decode": { "class_type": "VAEDecodeAudio", "inputs": { "samples": ["sampler", 0], "vae": ["checkpoint", 2] } },
+  "save": { "class_type": "SaveAudio", "inputs": { "audio": ["decode", 0], "filename_prefix": "audio/autofoley" } }
+}

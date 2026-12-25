@@ -1,0 +1,8 @@
+# generated sounds and their source audio stay out; recipes worth keeping can be added with git add -f
+sounds/
+*_ai/
+ai_takes.sh
+*.bundle
+node_modules/
+*.tgz
+*.tmp

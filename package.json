@@ -1,0 +1,1 @@
+{ "name": "autofoley", "version": "1.0.0", "private": true, "description": "Make and edit game sound effects from the command line", "bin": { "foley": "foley.js" }, "scripts": { "test": "node --test" }, "engines": { "node": ">=18" } }
